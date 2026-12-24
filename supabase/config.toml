@@ -1,0 +1,5 @@
+project_id = "gorras-store"
+
+# El webhook lo llama Mercado Pago (sin JWT de Supabase): se autentica con la firma HMAC.
+[functions.mp-webhook]
+verify_jwt = false
